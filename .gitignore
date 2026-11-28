@@ -1,0 +1,5 @@
+# Private detailed book chapter notes - do not push
+notes/
+
+# macOS
+.DS_Store
