@@ -4,6 +4,17 @@
 > For deeper reading: *Build a Large Language Model (From Scratch)* by Sebastian Raschka (Manning).
 > Not affiliated with or endorsed by the author or publisher.
 
+## Learning objectives
+
+By the end of Day 5, you should be able to:
+
+- Explain why attention exists: every token can directly attend to every other token, with no sequential bottleneck.
+- Describe **Query (Q)**, **Key (K)**, and **Value (V)** as a library-lookup metaphor.
+- Walk through the four-step computation: score → scale → softmax → weighted sum.
+- Run the pure-Python numeric example and reproduce the real output.
+- Explain why we scale by `√d_k`, why softmax is used, and what **causal attention** does for GPT.
+- Recognize self-attention as the same mechanism applied to every token in a sequence.
+
 ## The question
 
 Token embeddings plus positional embeddings turn words into ordered vectors. But those vectors don't yet share information across tokens. How does a token find out which other tokens are relevant to it?
