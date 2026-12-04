@@ -11,6 +11,7 @@ An independent, project-driven path through LLM fundamentals. These notes are in
 | 3 | From Token IDs to Input Embeddings | [Day 3 — From Token IDs to Input Embeddings](days/day-03-from-token-ids-to-input-embeddings.md) |
 | 4 | Positional Embeddings | [Day 4 — Positional Embeddings](days/day-04-positional-embeddings.md) |
 | 5 | Attention | [Day 5 — Attention](days/day-05-attention.md) |
+| 6 | Multi-Head Attention | [Day 6 — Multi-Head Attention](days/day-06-multi-head-attention.md) |
 
 ## Learning path
 
@@ -20,7 +21,8 @@ graph LR
     D2 --> D3[Day 3: Input Embeddings]
     D3 --> D4[Day 4: Positional Embeddings]
     D4 --> D5[Day 5: Attention]
-    D5 -.-> D6[Next: Multi-Head Attention]
+    D5 --> D6[Day 6: Multi-Head Attention]
+    D6 -.-> D7[Next: Transformer Blocks]
 ```
 
 ## How this repo works
