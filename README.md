@@ -12,6 +12,7 @@ An independent, project-driven path through LLM fundamentals. These notes are in
 | 4 | Positional Embeddings | [Day 4 — Positional Embeddings](days/day-04-positional-embeddings.md) |
 | 5 | Attention | [Day 5 — Attention](days/day-05-attention.md) |
 | 6 | Multi-Head Attention | [Day 6 — Multi-Head Attention](days/day-06-multi-head-attention.md) |
+| 7 | Transformer Blocks | [Day 7 — Transformer Blocks](days/day-07-transformer-blocks.md) |
 
 ## Learning path
 
@@ -22,7 +23,8 @@ graph LR
     D3 --> D4[Day 4: Positional Embeddings]
     D4 --> D5[Day 5: Attention]
     D5 --> D6[Day 6: Multi-Head Attention]
-    D6 -.-> D7[Next: Transformer Blocks]
+    D6 --> D7[Day 7: Transformer Blocks]
+    D7 -.-> D8[Next: Full GPT Model]
 ```
 
 ## How this repo works
