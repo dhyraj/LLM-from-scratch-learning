@@ -14,6 +14,7 @@ An independent, project-driven path through LLM fundamentals. These notes are in
 | 6 | Multi-Head Attention | [Day 6 — Multi-Head Attention](days/day-06-multi-head-attention.md) |
 | 7 | Transformer Blocks | [Day 7 — Transformer Blocks](days/day-07-transformer-blocks.md) |
 | 8 | Full GPT Model | [Day 8 — Full GPT Model](days/day-08-full-gpt-model.md) |
+| 9 | Training Loop | [Day 9 — Training Loop](days/day-09-training-loop.md) |
 
 ## Learning path
 
@@ -26,7 +27,8 @@ graph LR
     D5 --> D6[Day 6: Multi-Head Attention]
     D6 --> D7[Day 7: Transformer Blocks]
     D7 --> D8[Day 8: Full GPT Model]
-    D8 -.-> D9[Next: Training Loop]
+    D8 --> D9[Day 9: Training Loop]
+    D9 -.-> D10[Next: Generation and Sampling]
 ```
 
 ## How this repo works
