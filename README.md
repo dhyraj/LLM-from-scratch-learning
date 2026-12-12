@@ -15,6 +15,7 @@ An independent, project-driven path through LLM fundamentals. These notes are in
 | 7 | Transformer Blocks | [Day 7 — Transformer Blocks](days/day-07-transformer-blocks.md) |
 | 8 | Full GPT Model | [Day 8 — Full GPT Model](days/day-08-full-gpt-model.md) |
 | 9 | Training Loop | [Day 9 — Training Loop](days/day-09-training-loop.md) |
+| 10 | Generation and Sampling | [Day 10 — Generation and Sampling](days/day-10-generation-and-sampling.md) |
 
 ## Learning path
 
@@ -28,7 +29,8 @@ graph LR
     D6 --> D7[Day 7: Transformer Blocks]
     D7 --> D8[Day 8: Full GPT Model]
     D8 --> D9[Day 9: Training Loop]
-    D9 -.-> D10[Next: Generation and Sampling]
+    D9 --> D10[Day 10: Generation and Sampling]
+    D10 -.-> D11[Next: Fine-Tuning]
 ```
 
 ## How this repo works
