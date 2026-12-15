@@ -16,6 +16,7 @@ An independent, project-driven path through LLM fundamentals. These notes are in
 | 8 | Full GPT Model | [Day 8 — Full GPT Model](days/day-08-full-gpt-model.md) |
 | 9 | Training Loop | [Day 9 — Training Loop](days/day-09-training-loop.md) |
 | 10 | Generation and Sampling | [Day 10 — Generation and Sampling](days/day-10-generation-and-sampling.md) |
+| 11 | Fine-Tuning | [Day 11 — Fine-Tuning](days/day-11-fine-tuning.md) |
 
 ## Learning path
 
@@ -30,7 +31,8 @@ graph LR
     D7 --> D8[Day 8: Full GPT Model]
     D8 --> D9[Day 9: Training Loop]
     D9 --> D10[Day 10: Generation and Sampling]
-    D10 -.-> D11[Next: Fine-Tuning]
+    D10 --> D11[Day 11: Fine-Tuning]
+    D11 -.-> D12[Next: Evaluation]
 ```
 
 ## How this repo works
