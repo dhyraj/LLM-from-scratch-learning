@@ -17,6 +17,7 @@ An independent, project-driven path through LLM fundamentals. These notes are in
 | 9 | Training Loop | [Day 9 — Training Loop](days/day-09-training-loop.md) |
 | 10 | Generation and Sampling | [Day 10 — Generation and Sampling](days/day-10-generation-and-sampling.md) |
 | 11 | Fine-Tuning | [Day 11 — Fine-Tuning](days/day-11-fine-tuning.md) |
+| 12 | Evaluation | [Day 12 — Evaluation](days/day-12-evaluation.md) |
 
 ## Learning path
 
@@ -32,7 +33,8 @@ graph LR
     D8 --> D9[Day 9: Training Loop]
     D9 --> D10[Day 10: Generation and Sampling]
     D10 --> D11[Day 11: Fine-Tuning]
-    D11 -.-> D12[Next: Evaluation]
+    D11 --> D12[Day 12: Evaluation]
+    D12 -.-> D13[Next: Capstone GPT Project]
 ```
 
 ## How this repo works
