@@ -19,6 +19,7 @@ An independent, project-driven path through LLM fundamentals. These notes are in
 | 11 | Fine-Tuning | [Day 11 — Fine-Tuning](days/day-11-fine-tuning.md) |
 | 12 | Evaluation | [Day 12 — Evaluation](days/day-12-evaluation.md) |
 | 13 | Capstone GPT Project | [Day 13 — Capstone GPT Project](days/day-13-capstone-gpt-project.md) |
+| 14 | Ship the Capstone | [Day 14 — Ship the Capstone](days/day-14-ship-the-capstone.md) |
 
 ## Learning path
 
@@ -36,7 +37,7 @@ graph LR
     D10 --> D11[Day 11: Fine-Tuning]
     D11 --> D12[Day 12: Evaluation]
     D12 --> D13[Day 13: Capstone GPT Project]
-    D13 -.-> D14[Next: Ship the Capstone]
+    D13 --> D14[Day 14: Ship the Capstone]
 ```
 
 ## How this repo works
